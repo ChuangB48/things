@@ -1,0 +1,2 @@
+假方塊:
+/summon falling_block ~ ~ ~ {BlockState:{id:"方塊"},NoGravity:1b,Time:2147483647}
